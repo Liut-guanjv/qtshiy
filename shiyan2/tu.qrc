@@ -1,0 +1,21 @@
+<RCC>
+    <qresource prefix="/">
+        <file>../../../tu(1)/tu/bans.png</file>
+        <file>../../../tu(1)/tu/bc.png</file>
+        <file>../../../tu(1)/tu/cz.png</file>
+        <file>../../../tu(1)/tu/fz.png</file>
+        <file>../../../tu(1)/tu/ht.png</file>
+        <file>../../../tu(1)/tu/jq.png</file>
+        <file>../../../tu(1)/tu/lc.png</file>
+        <file>../../../tu(1)/tu/qj.png</file>
+        <file>../../../tu(1)/tu/th.png</file>
+        <file>../../../tu(1)/tu/wenj.png</file>
+        <file>../../../tu(1)/tu/wjianj.png</file>
+        <file>../../../tu(1)/tu/xshh.png</file>
+        <file>../../../tu(1)/tu/zdhh.png</file>
+        <file>../../../tu(1)/tu/zi.png</file>
+        <file>../../../tu(1)/tu/zt.png</file>
+        <file>../../../tu(1)/tu/ztsz.png</file>
+        <file>../../../tu(1)/tu/ztys.png</file>
+    </qresource>
+</RCC>
